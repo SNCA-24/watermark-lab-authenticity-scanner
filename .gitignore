@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.hypothesis/
+.nox/
+.tox/
+.ipynb_checkpoints/
+.coverage
+.coverage.*
+htmlcov/
+*.log
+
+# Virtual environments
+.venv/
+.venv_clean/
+venv/
+env/
+.env
+.env.*
+.python-version
+
+# Build
+build/
+dist/
+*.egg-info/
+
+# Outputs
+out/
+runs/
+ui_artifacts/
+
+# Editors / OS
+.DS_Store
+.vscode/
+.idea/
+
+# Local config
+config.yaml
+
+# Internal review artifacts
+docs/portfolio_review/
+docs/academic_archive/
+
+# Legacy workspace bulk data not needed for the supported public path
+group9_sourcecode_20251202/

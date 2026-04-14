@@ -1,0 +1,42 @@
+# Default configuration for Watermark Lab
+
+system:
+  log_level: INFO
+  max_workers: 1
+  memory_limit_gb: 4
+
+embedding:
+  default_alpha: 0.012
+  default_wavelet: haar
+  default_levels: 1
+  default_bands:
+    - LH
+    - HL
+  binarize_threshold: 0.5
+
+batch:
+  chunk_size: 50
+  checkpoint_interval: 10
+  fail_fast: false
+
+scanner:
+  max_dimension: 2048
+  timeout_seconds: 5
+  ela_quality: 95
+  ela_threshold: 0.6
+
+api:
+  host: 127.0.0.1
+  port: 8000
+  max_concurrent_requests: 10
+  request_timeout: 30
+
+validation:
+  max_file_size_mb: 50
+  min_dimension: 64
+  max_dimension: 8192
+  supported_formats:
+    - PNG
+    - JPEG
+    - TIFF
+    - BMP

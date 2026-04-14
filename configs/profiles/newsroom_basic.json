@@ -1,0 +1,9 @@
+{
+  "name": "newsroom_basic",
+  "jpeg_q": [95, 80, 60, 40, 30],
+  "gaussian_sigma": [5, 10],
+  "rotate_deg": [-1, 1, -3, 3],
+  "scale": [0.75, 1.25],
+  "center_crop": true,
+  "seed": 1337
+}
