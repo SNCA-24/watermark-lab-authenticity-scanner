@@ -42,8 +42,10 @@ ui_artifacts/
 config.yaml
 
 # Internal review artifacts
+career_os_evidence_draft.md
 docs/portfolio_review/
 docs/academic_archive/
+docs/github_readme_standard.md
 
 # Legacy workspace bulk data not needed for the supported public path
 group9_sourcecode_20251202/
